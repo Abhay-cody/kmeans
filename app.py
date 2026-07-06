@@ -97,7 +97,7 @@ st.markdown("---")
 st.markdown(
     """
     <div style="text-align: center; padding: 15px 0;">
-        <h3>Contact The Developer</b></h3>
+        <h3>Contact The Developer.....</b></h3>
         <h4>👨‍💻 Developed by <b>Abhay Kumar Gupta</b></h4>
         <p>
             <a href="https://github.com/Abhay-cody/kmeans" target="_blank">
