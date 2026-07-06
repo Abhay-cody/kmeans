@@ -88,3 +88,29 @@ ax2.set_title("Elbow Plot")
 st.pyplot(fig2)
 
 st.success("Optimal value of K from the elbow plot is approximately 3.")
+
+# ===========================
+# Footer
+# ===========================
+st.markdown("---")
+
+st.markdown(
+    """
+    <div style="text-align: center; padding: 15px 0;">
+        <h4>👨‍💻 Developed by <b>Abhay Kumar Gupta</b></h4>
+        <p>
+            <a href="https://github.com/Abhay-cody/kmeans" target="_blank">
+                📂 GitHub Repository
+            </a>
+            &nbsp;&nbsp;|&nbsp;&nbsp;
+            <a href="https://www.linkedin.com/in/abhay-kumar-gupta-104a18397/" target="_blank">
+                💼 LinkedIn Profile
+            </a>
+        </p>
+        <p style="color:gray; font-size:14px;">
+            Thank you for visiting this Machine Learning project.
+        </p>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
