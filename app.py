@@ -19,8 +19,8 @@ from sklearn.preprocessing import MinMaxScaler
 # Page Configuration
 # -----------------------------------
 st.set_page_config(
-    page_title="House Price Prediction",
-    page_icon="🏠",
+    page_title="Iris Flower Clustering",
+    page_icon="🌸",
     layout="centered"
 )
 
