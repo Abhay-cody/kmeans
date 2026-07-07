@@ -15,6 +15,15 @@ from sklearn.datasets import load_iris
 from sklearn.cluster import KMeans
 from sklearn.preprocessing import MinMaxScaler
 
+# -----------------------------------
+# Page Configuration
+# -----------------------------------
+st.set_page_config(
+    page_title="House Price Prediction",
+    page_icon="🏠",
+    layout="centered"
+)
+
 st.title("🌸 Iris Flower Clustering using K-Means")
 
 # Load Dataset
